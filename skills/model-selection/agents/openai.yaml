@@ -1,0 +1,4 @@
+interface:
+  display_name: "模型选型"
+  short_description: "从业务目标、候选调研和真实场景评测，到成本决策与主备模型选择"
+  default_prompt: "使用 $model-selection，结合我的业务目标和约束，完成候选模型筛选、评测设计、实测分析与主备模型选择。"
