@@ -4,7 +4,7 @@
 
 **一组面向真实工作流持续打磨、可独立安装的 Codex Skills。**
 
-[![Skills](https://img.shields.io/badge/Skills-8-22C55E?style=flat-square&labelColor=111827)](#skills-catalog)
+[![Skills](https://img.shields.io/badge/Skills-9-22C55E?style=flat-square&labelColor=111827)](#skills-catalog)
 [![Platform](https://img.shields.io/badge/Platform-Codex-4F8FF7?style=flat-square&labelColor=111827&logo=openai&logoColor=white)](#install)
 [![Format](https://img.shields.io/badge/Format-SKILL.md-8B5CF6?style=flat-square&labelColor=111827)](#structure)
 [![Language](https://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-F59E0B?style=flat-square&labelColor=111827)](#skills-catalog)
@@ -20,7 +20,7 @@
 
 这里收录我在产品、写作、AI 评测、文档整理和项目交付中持续使用的 Codex Skills。每个 Skill 都有独立的触发范围、工作流程与必要参考资料，可以单独安装，也可以一次选择多个。
 
-当前共收录 **8 个 Skills**。每个目录中的 `SKILL.md` 是能力入口；`agents/`、`references/`、`scripts/` 和 `templates/` 只在该 Skill 确实需要时提供。
+当前共收录 **9 个 Skills**。每个目录中的 `SKILL.md` 是能力入口；`agents/`、`references/`、`scripts/` 和 `templates/` 只在该 Skill 确实需要时提供。
 
 <a id="skills-catalog"></a>
 ## Skill 目录
@@ -33,6 +33,7 @@
 | `human-writing` | 从选题、观点深挖和公开材料检索，到中文文章、故事、口播与演讲稿的共创和改稿。 | [打开](skills/human-writing) |
 | `evaluation-assistant` | 将模糊的模型、Prompt、Agent 或 Skill 评测需求，整理为目标卡、覆盖矩阵、评测集和可执行 Rubric。 | [打开](skills/evaluation-assistant) |
 | `feishu-doc-incremental-merge` | 把会议纪要、录音总结或参考资料中的新增信息去重后，按语义位置融合进既有飞书文档。 | [打开](skills/feishu-doc-incremental-merge) |
+| **竞品分析** (`competitor-analysis`) | 选择竞品并从功能、体验、盈利、推广、团队和战略六个维度对标，核验来源，输出定位与立项建议；附完整原始 Prompt。 | [打开](skills/competitor-analysis) |
 | `product-analysis` | 从产品截图和操作证据反向整理用户旅程、Agent 契约、System Prompt 与产品全景架构。 | [打开](skills/product-analysis) |
 | `readme-plus` | 创建或改造可信、可读、可行动的 GitHub README，并按受众控制徽章、安装、开发信息和产品策略的公开边界。 | [打开](skills/readme-plus) |
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品分析"
+  short_description: "从竞品选择与六维对标到证据核验，形成可用于定位和立项的建议"
+  default_prompt: "请使用 $competitor-analysis 分析【产品名】，围绕【业务目标】选择竞品、核验来源并给出差异化建议。"
