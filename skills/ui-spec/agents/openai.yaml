@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Spec"
+  short_description: "按 UI 规范优化现有页面的排版、配色和间距，去掉 AI 味"
+  default_prompt: "请用 $ui-spec 检查并优化这个界面，去掉 AI 味，保留现有功能。"
